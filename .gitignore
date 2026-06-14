@@ -1,0 +1,5 @@
+﻿subscribers.txt
+__pycache__/
+*.pyc
+.env
+temp/
